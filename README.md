@@ -8,7 +8,7 @@
 
 - `hugo.yaml`：站点配置
 - `content/`：文章与页面（Markdown）
-- `themes/PaperMod/`：主题（MIT 许可，v8.0）
+- `themes/PaperMod/`：主题（MIT 许可，取自 master 分支 commit 8915664，2026-12-19）
 - `.github/workflows/hugo.yaml`：自动构建并部署
 
 ## 本地预览
