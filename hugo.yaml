@@ -31,7 +31,7 @@ params:
   tocopen: false
   homeInfoParams:
     Title: "你好，欢迎来访"
-    Content: "这里记录一些平时的想法、折腾过程和读到的内容。慢慢写，慢慢更。"
+    Content: "这里记录一些平时的想法、折腾过程和读到的内容。慢慢写，慢慢更。\n\n正在读《成事在人》；接下来要读《真本事》和《新收入》。"
   socialIcons:
     - name: "github"
       url: "https://github.com/passingby000"
@@ -60,6 +60,10 @@ menu:
       name: "归档"
       url: "/archives/"
       weight: 30
+    - identifier: "books"
+      name: "书单"
+      url: "/books/"
+      weight: 40
 
 outputs:
   home:
