@@ -1,0 +1,80 @@
+# Hugo 站点配置 —— 个人博客
+baseURL: "https://passingby000.github.io/"
+locale: "zh-cn"
+title: "随手记"
+theme: "PaperMod"
+enableRobotsTXT: true
+enableEmoji: false
+defaultContentLanguage: "zh"
+enableInlineShortcodes: false
+hasCJKLanguage: true
+# PaperMod 默认值
+params:
+  env: production
+  description: "一个随手记录想法的小站。"
+  author: "passingby000"
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: true
+  disableScrollToTop: false
+  comments: false
+  hidemeta: false
+  hideSummary: false
+  showtoc: false
+  tocopen: false
+  homeInfoParams:
+    Title: "你好，欢迎来访"
+    Content: "这里记录一些平时的想法、折腾过程和读到的内容。慢慢写，慢慢更。"
+  socialIcons:
+    - name: "github"
+      url: "https://github.com/passingby000"
+    - name: "rss"
+      url: "index.xml"
+  assets:
+    favicon: "/favicon.svg"
+    favicon16x16: "/favicon.svg"
+    favicon32x32: "/favicon.svg"
+  editPost:
+    URL: "https://github.com/passingby000/passingby000.github.io/blob/main/content"
+    Text: "查看原文"
+    appendFilePath: true
+
+menu:
+  main:
+    - identifier: "posts"
+      name: "文章"
+      url: "/posts/"
+      weight: 10
+    - identifier: "about"
+      name: "关于"
+      url: "/about/"
+      weight: 20
+    - identifier: "archives"
+      name: "归档"
+      url: "/archives/"
+      weight: 30
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+pagination:
+  pagerSize: 10
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+  highlight:
+    noClasses: false
+  tableOfContents:
+    startLevel: 2
